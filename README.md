@@ -117,11 +117,3 @@ An intelligent recommendation system that suggests movies using Machine Learning
 </p>
 
 ---
-
-<div align="center">
-
-### ⭐ *"Turning curiosity into intelligent solutions through code."*
-
-<img src="https://komarev.com/ghpvc/?username=Harshit-2006&style=for-the-badge&color=blue"/>
-
-</div>
